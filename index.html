@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>视觉小说设定编辑器</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">VN Planner</p>
+        <h1 id="page-title">视觉小说设定编辑器</h1>
+      </div>
+      <div class="actions">
+        <button id="save-btn" type="button">保存</button>
+        <button id="reload-btn" type="button">重载</button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <nav class="tabs" aria-label="编辑区">
+        <button class="tab active" data-tab="overview" type="button">概览</button>
+        <button class="tab" data-tab="loops" type="button">三周目</button>
+        <button class="tab" data-tab="characters" type="button">角色</button>
+        <button class="tab" data-tab="mechanics" type="button">机制</button>
+        <button class="tab" data-tab="route" type="button">真结局</button>
+        <button class="tab" data-tab="plan" type="button">开发计划</button>
+        <button class="tab" data-tab="notes" type="button">修改记录</button>
+        <button class="tab" data-tab="json" type="button">JSON</button>
+      </nav>
+
+      <section id="editor" class="editor" aria-live="polite"></section>
+    </main>
+
+    <footer class="statusbar">
+      <span id="status">正在载入...</span>
+      <span>保存目标：project-data.json</span>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

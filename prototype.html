@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>晚晴之后 - 可玩规则原型</title>
+    <link rel="stylesheet" href="prototype.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Playable Prototype</p>
+        <h1>晚晴之后</h1>
+      </div>
+      <div class="top-actions">
+        <span id="save-status">未载入存档</span>
+        <button id="restart-btn" type="button">重新开始</button>
+      </div>
+    </header>
+
+    <main class="game">
+      <section class="scene">
+        <div class="dayline">
+          <span id="loop-label">第一周目</span>
+          <span id="day-label">Day 1</span>
+          <span id="slot-label">上午</span>
+        </div>
+        <h2 id="scene-title">新生报到日</h2>
+        <p id="scene-text"></p>
+        <div id="check-result" class="result"></div>
+      </section>
+
+      <aside class="stats">
+        <h2>主角状态</h2>
+        <div id="stats-list"></div>
+        <h2>关系与线索</h2>
+        <div id="flags-list"></div>
+      </aside>
+
+      <section class="calendar">
+        <h2>本周日历</h2>
+        <div id="calendar-list"></div>
+      </section>
+
+      <section class="actions">
+        <h2>选择本时段行动</h2>
+        <div id="action-list"></div>
+      </section>
+
+      <section class="log">
+        <h2>行动记录</h2>
+        <ol id="log-list"></ol>
+      </section>
+    </main>
+
+    <script src="prototype.js"></script>
+  </body>
+</html>
